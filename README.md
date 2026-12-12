@@ -12,7 +12,7 @@
   &nbsp;&nbsp;
   <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;&nbsp;
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-B45309?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://manyusialphonce.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-B45309?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 <img src="./assets/tech-badges.svg" alt="Java, Python, Spring Boot, React, PostgreSQL, Linux, GitHub and Cybersecurity" width="452"/>
@@ -276,7 +276,7 @@ I enjoy working with people who want to turn ideas into useful products.
 &nbsp;
 <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &nbsp;
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-B45309?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://manyusialphonce.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-B45309?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 &nbsp;
 <a href="https://github.com/manyusialphonce"><img src="https://img.shields.io/badge/GITHUB-MANYUSIALPHONCE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
